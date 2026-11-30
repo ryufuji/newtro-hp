@@ -184,7 +184,7 @@ export const catalog: CatalogItem[] = [
     price: 6600,
     status: "limited",
     where: BAR_OMATSURI,
-    image: "/catalog/fintech-okinawa-tee.jpg",
+    image: "/catalog/fintech-okinawa-tee-v2.jpg",
     back: "/catalog/tee-back-standard.jpg",
     fit: "contain",
   },
