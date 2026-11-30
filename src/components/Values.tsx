@@ -16,11 +16,6 @@ const values = [
     title: "100人より、深く刺さる10人",
     body: "全員に届く言葉を選ばない。文脈を共有できる10人に、強く打ち抜くデザインへ。",
   },
-  {
-    n: "04",
-    title: "二度と作らない",
-    body: "30枚刷ったら終わり。再生産しない。「あの時持っていた」が事実として残る設計。",
-  },
 ];
 
 export function Values() {
@@ -29,11 +24,11 @@ export function Values() {
       <SectionBar
         index="05"
         title="VALUES — 大事にしたいこと"
-        hint="VALUES.CFG // 4 ITEMS"
+        hint={`VALUES.CFG // ${values.length} ITEMS`}
       />
       <div className="relative dot-grid noise px-5 sm:px-10 py-16 sm:py-24">
         <div className="mx-auto max-w-6xl relative z-10">
-          <div className="grid gap-px bg-ink border-2 border-ink rounded-md overflow-hidden sm:grid-cols-2">
+          <div className="grid gap-px bg-ink border-2 border-ink rounded-md overflow-hidden sm:grid-cols-3">
             {values.map((v) => (
               <div key={v.n} className="bg-paper p-7 sm:p-8">
                 <p className="font-bebas text-2xl text-ink-soft">{v.n}</p>

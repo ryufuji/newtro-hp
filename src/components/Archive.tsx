@@ -14,7 +14,7 @@ const works: Work[] = [
     caption:
       "金融×テクノロジーを意味する造語「フィンテック」。テックの部分しか頭に残らず、テック＝テクノだと解釈した結果、テクノカットの女の子が生まれた。着ているのは、Yellow Magic Orchestra のあの赤い衣装。",
     accent: "var(--color-fintech)",
-    edition: "EDITION OF 30 / T-SHIRT ¥6,600 (税込)",
+    edition: "T-SHIRT ¥6,600 (税込)",
     interpreter: "松尾陽介",
     status: "available",
   },
@@ -30,7 +30,7 @@ const works: Work[] = [
     caption:
       "ブロックチェーン技術による自動データベース管理。第三者を介在させない通信が生むインターネットの可能性。「3.0」と聞いて、視力がめちゃくちゃ良い人をデザインした。",
     accent: "var(--color-web3)",
-    edition: "EDITION OF 30 / T-SHIRT ¥6,600 (税込)",
+    edition: "T-SHIRT ¥6,600 (税込)",
     interpreter: "松尾陽介",
     status: "available",
   },
@@ -48,7 +48,7 @@ export function Archive() {
         <div className="mx-auto max-w-6xl relative z-10">
           <p className="max-w-2xl text-sm sm:text-base leading-relaxed text-ink-soft">
             時代のキーワードを「女の子」に翻訳する辞典。
-            一語につき一人、30枚限定、二度と作らない。
+            一語につき、一人。
           </p>
 
           <div className="mt-10 grid gap-8 md:grid-cols-2">

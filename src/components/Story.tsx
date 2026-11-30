@@ -92,10 +92,7 @@ export function Story() {
                 </p>
                 <p>
                   すべての作品は
-                  <em className="text-web3-deep not-italic">
-                    「一語につき一人」「30枚限定」「二度と作らない」
-                  </em>
-                  。
+                  <em className="text-web3-deep not-italic">「一語につき一人」</em>。
                   <br />
                   擬人化辞典は、そろえる楽しみのために作られます。
                 </p>

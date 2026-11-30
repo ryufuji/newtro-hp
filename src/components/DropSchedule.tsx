@@ -64,8 +64,6 @@ export function DropSchedule() {
         <div className="mx-auto max-w-5xl relative z-10">
           <p className="max-w-2xl text-sm sm:text-base leading-relaxed text-paper/80">
             販売は完全にスケジュール制。
-            <br />
-            各 DROP は EC + POPUP の分割販売で 30 枚限定、二度と作らない。
           </p>
 
           <div className="mt-10 border-2 border-paper/30 rounded-md overflow-hidden bg-ink/40 backdrop-blur-[1px]">
@@ -142,7 +140,7 @@ export function DropSchedule() {
 
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
             <ECLink />
-            <Note title="POPUP" body="15枚 / 会場限定（情報は順次告知）" />
+            <Note title="POPUP" body="会場限定（情報は順次告知）" />
             <Note title="LINE先行" body="24時間先行アクセス / 公式LINE登録者" />
           </div>
 
@@ -174,9 +172,6 @@ export function DropSchedule() {
             </p>
           </div>
 
-          <p className="mt-6 text-center text-xs tracking-[0.2em] text-paper/55">
-            ※ 完売後は再生産しません。"NEVER REPRINTED" がブランドポリシーです。
-          </p>
         </div>
       </div>
     </section>
@@ -207,7 +202,7 @@ function ECLink() {
         <span className="ml-auto opacity-70 group-hover:opacity-100">↗</span>
       </p>
       <p className="mt-1 text-sm leading-relaxed text-paper/90">
-        15枚 / 通販サイトへ
+        通販サイトへ
       </p>
     </a>
   );
