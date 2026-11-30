@@ -141,11 +141,10 @@ export const catalog: CatalogItem[] = [
 
   // ── 冬限定 ──
   {
-    // TODO 確認: 価格
     id: "winter-longsleeve",
     name: "NewTique ロングTシャツ",
     category: "LONG SLEEVE",
-    price: null,
+    price: 7700,
     colors: ["ブラック", "ホワイト"],
     status: "limited",
     where: BAR_OMATSURI,
@@ -154,11 +153,10 @@ export const catalog: CatalogItem[] = [
     fit: "contain",
   },
   {
-    // TODO 確認: 価格
     id: "winter-hoodie",
     name: "WEB3.0 パーカー",
     category: "HOODIE",
-    price: null,
+    price: 14300,
     colors: ["ブラック", "ホワイト"],
     status: "limited",
     where: BAR_OMATSURI,
@@ -169,11 +167,10 @@ export const catalog: CatalogItem[] = [
 
   // ── 沖縄ver（Bar OMATSURI） ──
   {
-    // TODO 確認: 価格
     id: "okinawa-ryuso",
     name: "WEB3.0 沖縄ver",
     category: "T-SHIRT",
-    price: null,
+    price: 6600,
     status: "limited",
     where: BAR_OMATSURI,
     image: "/catalog/okinawa-ryuso-tee.jpg",
@@ -181,14 +178,13 @@ export const catalog: CatalogItem[] = [
     fit: "contain",
   },
   {
-    // TODO 確認: 価格
     id: "okinawa-flower",
     name: "FinTech 沖縄ver",
     category: "T-SHIRT",
-    price: null,
+    price: 6600,
     status: "limited",
     where: BAR_OMATSURI,
-    image: "/catalog/okinawa-flower-tee.jpg",
+    image: "/catalog/fintech-okinawa-tee.jpg",
     back: "/catalog/tee-back-standard.jpg",
     fit: "contain",
   },
@@ -236,11 +232,10 @@ export const catalog: CatalogItem[] = [
 
   // ── 野球シリーズ ──
   {
-    // TODO 確認: 価格
     id: "baseball-ddos",
     name: "DDoS attack",
     category: "T-SHIRT",
-    price: null,
+    price: 6600,
     status: "limited",
     where: BAR_OMATSURI,
     image: "/catalog/baseball-ddos-tee.jpg",
@@ -249,11 +244,10 @@ export const catalog: CatalogItem[] = [
     fit: "contain",
   },
   {
-    // TODO 確認: 価格
     id: "baseball-decentralized",
     name: "DECENTRALIZED",
     category: "T-SHIRT",
-    price: null,
+    price: 6600,
     status: "limited",
     where: BAR_OMATSURI,
     image: "/catalog/baseball-decentralized-tee.jpg",
