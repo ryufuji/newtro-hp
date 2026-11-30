@@ -10,6 +10,7 @@ const NAV = [
   { label: "Interpreter", href: "#interpreter" },
   { label: "Guests", href: "#collaborations" },
   { label: "Values", href: "#values" },
+  { label: "Catalog", href: "#catalog" },
   { label: "Drops", href: "#drops" },
 ];
 
@@ -72,7 +73,7 @@ export function StickyHeader() {
           />
         </a>
 
-        <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
+        <nav className="hidden md:flex items-center gap-4 lg:gap-7 text-sm font-medium">
           {NAV.map((n) => (
             <a
               key={n.href}

@@ -1,4 +1,5 @@
 import { Archive } from "@/components/Archive";
+import { Catalog } from "@/components/Catalog";
 import { Collaborations } from "@/components/Collaborations";
 import { DropSchedule } from "@/components/DropSchedule";
 import { Footer } from "@/components/Footer";
@@ -21,6 +22,7 @@ export default function Home() {
       <Interpreter />
       <Collaborations />
       <Values />
+      <Catalog />
       <DropSchedule />
       <Signup />
       <Footer />

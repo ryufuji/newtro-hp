@@ -8,7 +8,8 @@ type Drop = {
   title: string;
   items: string;
   channels: string;
-  status: "scheduled" | "tba";
+  status: "done" | "onsale" | "scheduled" | "tba";
+  href?: string;
 };
 
 const drops: Drop[] = [
@@ -19,7 +20,7 @@ const drops: Drop[] = [
     title: "OPENING — 擬人化辞典 第1巻",
     items: "ARC.001 Fintech GIRL / ARC.002 Web 3.0 GIRL",
     channels: "EC + POPUP",
-    status: "scheduled",
+    status: "done",
   },
   {
     no: "DROP.002",
@@ -32,12 +33,22 @@ const drops: Drop[] = [
   },
   {
     no: "GUEST.DROP.01",
-    date: "TBA",
-    jst: "—",
-    title: "GUEST INTERPRETER × Newtique",
-    items: "外部の解釈者が持ち込む文脈を擬人化",
-    channels: "EC + POPUP",
-    status: "tba",
+    date: "2026.10.10",
+    jst: "— 10.12 / EBISU",
+    title: "NewTique × MADE IN WORLD&CO",
+    items: "クルーネックスウェット / Tシャツ / キャップ — POP UP 先行予約 + 当日販売",
+    channels: "POPUP (FOR4)",
+    status: "done",
+  },
+  {
+    no: "GUEST.DROP.02",
+    date: "2026.10.17",
+    jst: "18:00 JST",
+    title: "NewTique × #FR2",
+    items: "3デザイン。EC は Bunny Girl Tシャツ（¥9,900 / 数量限定）のみ。OKINAWA LIMITED・PIKAPIKA ver. はオンライン販売なし",
+    channels: "EC + FR2月桃",
+    status: "onsale",
+    href: "https://shop.newtique.jp/products/fr2-newtique-bunny-girl-tshirt",
   },
 ];
 
@@ -45,7 +56,7 @@ export function DropSchedule() {
   return (
     <section id="drops" className="relative bg-ink text-paper">
       <SectionBar
-        index="06"
+        index="07"
         title="DROP SCHEDULE — 販売スケジュール"
         hint={`DROPS.LOG // ${drops.length} ENTRIES`}
       />
@@ -90,6 +101,16 @@ export function DropSchedule() {
                     {d.title}
                   </p>
                   <p className="mt-1 text-xs text-paper/70">{d.items}</p>
+                  {d.href && (
+                    <a
+                      href={d.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 inline-flex items-center gap-1 font-bebas text-[11px] tracking-[0.2em] text-fintech underline underline-offset-4 hover:opacity-80"
+                    >
+                      BUY NOW / 購入ページへ ↗
+                    </a>
+                  )}
                 </div>
                 <div>
                   <p className="font-bebas tracking-[0.2em] text-xs text-paper/80">
@@ -99,12 +120,20 @@ export function DropSchedule() {
                 <div className="md:text-right">
                   <span
                     className={`inline-block font-bebas text-[10px] tracking-[0.3em] px-2 py-0.5 border ${
-                      d.status === "scheduled"
+                      d.status === "scheduled" || d.status === "onsale"
                         ? "border-fintech text-fintech"
-                        : "border-paper/40 text-paper/60"
+                        : d.status === "done"
+                          ? "border-paper/70 bg-paper/10 text-paper"
+                          : "border-paper/40 text-paper/60"
                     }`}
                   >
-                    {d.status === "scheduled" ? "SCHEDULED" : "TBA"}
+                    {d.status === "onsale"
+                      ? "ON SALE"
+                      : d.status === "scheduled"
+                      ? "SCHEDULED"
+                      : d.status === "done"
+                        ? "DONE"
+                        : "TBA"}
                   </span>
                 </div>
               </div>

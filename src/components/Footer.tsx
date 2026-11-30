@@ -11,7 +11,7 @@ export function Footer() {
   return (
     <footer className="relative bg-ink text-paper">
       <SectionBar
-        index="08"
+        index="09"
         title="FOOTER · CONTACT"
         hint={`_FOOTER.SYS // LAUNCH ${LAUNCH_LABEL_JP}`}
       />
